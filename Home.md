@@ -1,1 +1,2 @@
-[enter search criteria](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view)
+* [enter search criteria](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view)
+* [details of the current image](https://drive.google.com/file/d/14lb-T-6877LmXExy49Za-qi7zKW1jiTu/view?usp=sharing)
