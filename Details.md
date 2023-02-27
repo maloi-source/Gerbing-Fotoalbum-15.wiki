@@ -99,7 +99,7 @@ It is not necessary to have built in image processing functions. You can jump fr
 
 7.Delete files marked by marker column in data base and folder
 
-8.show [GEO position](file:///D:/Mein%20Web/eZeigeGEOPosition.html)
+8.[show GEO position](https://drive.google.com/open?id=15-9xXu84OSfALZk55Fb_ZLReIwesFpl9&authuser=maloi.gerbing%40gmail.com&usp=drive_fs)
 
 9.Go to the hyperlink
 
