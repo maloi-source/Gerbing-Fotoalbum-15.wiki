@@ -1,0 +1,36 @@
+Image data base software as image organizer:
+
+ 
+
+With ' GERBING Fotoalbum 15' (fotos.exe) you can [search](file:///D:/Mein%20Web/escreenshot.html) selectively for fotos or videos in a [data base](file:///D:/Mein%20Web/efaq.html#A1) in which you have stored keywords and location. After the search in the data base you can display the found fotos or videos. At the installation a small example data base is laid out. Enlarging the example data base to your own data base is very simply possible with the tool Fotosmdb. GERBING Fotoalbum 15 also can be started directly from a CD or DVD or the USB stick oder an external harddisk. That is possible, because the synchronisation is not lost between data base and files, if you copy your Fotoalbum (files, data base and programs) on another data medium. To do the copy you even need no special tool, the windows explorer will be sufficient. A data base is the only one way out, if users can not overlook or find again their variety of fotos or videos any more. You can import the EXIF and/or [IPTC fields](file:///D:/Mein%20Web/edetails.html#D1) of your fotos. You can install GERBING Fotoalbum 15 for using a microsoft access data base or a microsoft sql server.
+
+ 
+Data types/Formats:
+
+ 
+
+The program fotos.exe distinguishes at the fotos in
+
+- native data types
+
+- link data types
+
+
+Native data types are 'BMP', 'CUR', 'DIB', 'EMF', 'GIF', 'ICO', 'JPG', 'PNG', 'TIF', 'WMF'. 
+A native data type is immediately understood by the internal processing functions and all navigation requests like 'Go to another foto' or zoom work in a flash.
+
+ 
+
+Link data types are '3FR', 'ACR', 'ANI', ' ARW', 'B3D', 'CAM', 'CLP', 'CPT', 'CRW', 'CR2', ' CS1', ' CS4', ' CS16', 'DCM', 'DCR', ' DCS', 'DCX', 'DDS', 'DJVU', 'DNG', 'DWG', 'DXF', 'ECW', 'EMF', 'EPS', 'EEF', ' ERF', 'FITS', 'FPX', 'FSH', 'G3', 'HPGL', 'ICL', 'ICS', 'IFF', 'IMA', 'IMG', 'IW44', 'J2K', 'JNG', 'JP2', 'JPC',   'JPEG', 'JPM', 'KDC', 'LBM', 'LWF', ' MEF', 'MNG', 'MRW', 'MRSID', 'NEF', 'NGG', 'NLM', 'NOL', 'ORF', 'PBM', 'PCD', PCX', 'PEF', 'PGM', 'PIC', 'PICT', 'PPM', 'PSD', 'PSP', 'QTIF', 'RAF', 'RAS', 'RAW', 'RGB', 'RLE', 'SFF', 'SFW', 'SGI', 'SID', ' SR2', 'SRF', 'SUN', 'SWF', 'TGA', 'TTF', 'WAD', 'WAL', 'WBMP', 'X3F', 'XBM', 'XPM'.
+
+
+For a link data type the internal processing functions are not applicable. The program must execute a link on another program to display these data types. There happens exactly the same as if you would have double clicked this image file in the Windows Explorer.
+
+ 
+
+The program can manage and play videos with the data type
+'ASF', 'ASX' ,'AVI', 'FLV', 'MKV', 'MPE', 'MPEG', 'MPG', 'MOV', 'MP4', 'WMV'
+
+ 
+
+In addition 'GERBING Fotoalbum 15' can manage the file types DOC, DOCX, HTM, PDF, XLS.
