@@ -61,3 +61,12 @@ The major requirement of any photo/video cataloging software is to be able to qu
 -additional filter 'First hit per year'. So it is possible for example to pursue the annual development of a child. Only the file found first per year is shown.
 
 -[search photos with GEO position](https://drive.google.com/open?id=14nNIhnv4GNKcig12n8ZtcFQMwYKobF1r&authuser=maloi.gerbing%40gmail.com&usp=drive_fs) which are located in an area which is drawn on a map.
+
+* User defined database fields
+
+You can add user defined text fields at any time to the database (see tool Fotosmdb). With the help of Microsoft Access You can add user defined numeric fields to the database. If somebody collects photos of cars, he can for example create the fields performance, year of construction, cubic capacity.
+
+ 
+* Sorting by any criterion
+
+You can sort and group photos/videos by any criteria just by clicking the column headline in the [filename list](file:///D:/Mein%20Web/elistenfenster.html).
