@@ -39,16 +39,16 @@ In addition 'GERBING Fotoalbum 15' can manage the file types DOC, DOCX, HTM, PDF
 
 * The software is unicode-enabled
 
-A unicode-enabled software understands file names in any languages. The keywords used to describe the fotos/videos may be written in arbitrary languages. Even the [IPTC fields](https://drive.google.com/file/d/14lb-T-6877LmXExy49Za-qi7zKW1jiTu/view?usp=sharing) contained in the JPG fotos are displayed unicode-enabled.
+A unicode-enabled software understands file names in any languages. The keywords used to describe the photos/videos may be written in arbitrary languages. Even the [IPTC fields](https://drive.google.com/file/d/14lb-T-6877LmXExy49Za-qi7zKW1jiTu/view?usp=sharing) contained in the JPG photos are displayed unicode-enabled.
 
-* Manage fotos/videos through several albums
+* Manage photos/videos through several albums
 
-Sometimes, it is more convenient to break down your foto/video collection into several parts, especially if it consists of several tens of thousands of images. For example, your foto collection may contain fotos of your hobby (oldtimers) and private fotos (family and children). Just use the 'Ctrl + K' key to start the export to copy album parts into other albums.
+Sometimes, it is more convenient to break down your photo/video collection into several parts, especially if it consists of several tens of thousands of images. For example, your photo collection may contain photos of your hobby (oldtimers) and private fotos (family and children). Just use the 'Ctrl + K' key to start the export to copy album parts into other albums.
 
  
 * Powerful search
 
-The major requirement of any foto/video cataloging software is to be able to quickly find an image when it is required. GERBING Fotoalbum 15 offers a variety of ways to do this:
+The major requirement of any photo/video cataloging software is to be able to quickly find an image when it is required. GERBING Fotoalbum 15 offers a variety of ways to do this:
 
 -a filtering mask where you select AND or OR operation
 
