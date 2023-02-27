@@ -69,7 +69,7 @@ You can add user defined text fields at any time to the database (see tool Fotos
  
 * Sorting by any criterion
 
-You can sort and group photos/videos by any criteria just by clicking the column headline in the [filename list](https://drive.google.com/open?id=14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy&authuser=maloi.gerbing%40gmail.com&usp=drive_fs)
+You can sort and group photos/videos by any criteria just by clicking the column headline in the [filename list](https://drive.google.com/file/d/14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy/view)
 
 * The missing links problem
 
