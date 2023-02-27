@@ -39,7 +39,7 @@ In addition 'GERBING Fotoalbum 15' can manage the file types DOC, DOCX, HTM, PDF
 
 * The software is unicode-enabled
 
-A unicode-enabled software understands file names in any languages. The keywords used to describe the photos/videos may be written in arbitrary languages. Even the [IPTC fields](https://drive.google.com/file/d/14lb-T-6877LmXExy49Za-qi7zKW1jiTu/view?usp=sharing) contained in the JPG photos are displayed unicode-enabled.
+A unicode-enabled software understands file names in any languages. The keywords used to describe the photos/videos may be written in arbitrary languages. Even the [IPTC fields](https://drive.google.com/file/d/14lb-T-6877LmXExy49Za-qi7zKW1jiTu/view) contained in the JPG photos are displayed unicode-enabled.
 
 * Manage photos/videos through several albums
 
