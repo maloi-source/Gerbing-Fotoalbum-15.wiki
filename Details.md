@@ -70,3 +70,37 @@ You can add user defined text fields at any time to the database (see tool Fotos
 * Sorting by any criterion
 
 You can sort and group photos/videos by any criteria just by clicking the column headline in the [filename list](https://drive.google.com/open?id=14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy&authuser=maloi.gerbing%40gmail.com&usp=drive_fs)
+
+* The missing links problem
+
+Sometimes, files or folders are renamed outside of GERBING Fotoalbum 15 using Windows Explorer or some other application. In this case, some data base systems can lose track of links to the original imported files. GERBING Fotoalbum 15 has a solution to this problem. The solution can be found in the tool fotosmdb.exe. There are the functions Check1 and Check3. Check1 checks each data base record whether any photo or video found in the field filename really exists. Then you can delete records with not existing filenames. If you use the function Check3 in the next step you find photos/videos beeing no more or not yet in the data base and can them include into the data base.
+
+ 
+* Move database fields back to IPTC fields of JPG photos
+
+This function is interesting for users who use IPTC fields in their JPG photos, as well as for users who have not previously worked with the IPTC fields. In principle it is the reversal of the import of IPTC fields. The function is created for users having imported the IPTC fields of their photos to the keyword fields of the database and then have done a lot of editing and changing the database fields. Now there are possibly big differences between the keywords in the database and the keywords in the JPG photos. With the function 'IPTC...' in the tool fotosmdb.exe such users can synchronize the keywords in the database fields and in the IPTC fields of the JPG photos. Users who have not previously worked with IPTC fields do not need third-party software for generating metadata when using this function, .
+
+ 
+* Actions with the actual file
+
+It is not necessary to have built in image processing functions. You can jump from the actual file to your favorite Application connected with the filename extension. This and other actions can be selected from the [filename list](https://drive.google.com/open?id=14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy&authuser=maloi.gerbing%40gmail.com&usp=drive_fs). Here you have an overview over all these actions:
+
+1.Open for the actual file the Application connected with the filename extension
+
+2.Open the print program for the actual file
+
+3.Open the window 'New email'
+
+4.Open an explorer window where the actual file is selected
+
+5.Open RenamMdb for the actual file
+
+6.Select only the records marked by marker column
+
+7.Delete files marked by marker column in data base and folder
+
+8.show [GEO position](file:///D:/Mein%20Web/eZeigeGEOPosition.html)
+
+9.Go to the hyperlink
+
+10.field update by repeated import.(GPS coordinates)
