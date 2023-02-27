@@ -60,4 +60,4 @@ The major requirement of any photo/video cataloging software is to be able to qu
 
 -additional filter 'First hit per year'. So it is possible for example to pursue the annual development of a child. Only the file found first per year is shown.
 
--[search for fotos with GEO position](file:///D:/Mein%20Web/eSucheGEOPosition.html) which are located in an area which is drawn on a map.
+-[search photos with GEO position](https://drive.google.com/open?id=14nNIhnv4GNKcig12n8ZtcFQMwYKobF1r&authuser=maloi.gerbing%40gmail.com&usp=drive_fs) which are located in an area which is drawn on a map.
