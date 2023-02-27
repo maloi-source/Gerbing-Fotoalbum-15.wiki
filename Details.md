@@ -2,7 +2,7 @@
 
  
 
-With ' GERBING Fotoalbum 15' (fotos.exe) you can [search](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view) selectively for photos or videos in a data base in which you have stored keywords and location. After the search in the data base you can display the found photos or videos. At the installation a small example data base is laid out. Enlarging the example data base to your own data base is very simply possible with the tool Fotosmdb. GERBING Fotoalbum 15 also can be started directly from a CD or DVD or the USB stick oder an external harddisk. That is possible, because the synchronisation is not lost between data base and files, if you copy your Fotoalbum (files, data base and programs) on another data medium. To do the copy you even need no special tool, the windows explorer will be sufficient. A data base is the only one way out, if users can not overlook or find again their variety of fotos or videos any more. You can import the EXIF and/or IPTC fields of your photos. You can install GERBING Fotoalbum 15 for using a microsoft access data base or a microsoft sql server.
+With ' GERBING Fotoalbum 15' (fotos.exe) you can [search](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view) selectively for photos or videos in a data base in which you have stored keywords and location. After the search in the data base you can display the found photos or videos. At the installation a small example data base is laid out. Enlarging the example data base to your own data base is very simply possible with the tool Fotosmdb. GERBING Fotoalbum 15 also can be started directly from a CD or DVD or the USB stick oder an external harddisk. That is possible, because the synchronisation is not lost between data base and files, if you copy your Fotoalbum (files, data base and programs) on another data medium. To do the copy you even need no special tool, the windows explorer will be sufficient. A data base is the only one way out, if users can not overlook or find again their variety of photos or videos any more. You can import the EXIF and/or IPTC fields of your photos. You can install GERBING Fotoalbum 15 for using a microsoft access data base or a microsoft sql server.
 
  
 Data types/Formats:
@@ -17,7 +17,7 @@ The program fotos.exe distinguishes at the photos in
 
 
 Native data types are 'BMP', 'CUR', 'DIB', 'EMF', 'GIF', 'ICO', 'JPG', 'PNG', 'TIF', 'WMF'. 
-A native data type is immediately understood by the internal processing functions and all navigation requests like 'Go to another foto' or zoom work in a flash.
+A native data type is immediately understood by the internal processing functions and all navigation requests like 'Go to another photo' or zoom work in a flash.
 
  
 
@@ -43,7 +43,7 @@ A unicode-enabled software understands file names in any languages. The keywords
 
 * Manage photos/videos through several albums
 
-Sometimes, it is more convenient to break down your photo/video collection into several parts, especially if it consists of several tens of thousands of images. For example, your photo collection may contain photos of your hobby (oldtimers) and private fotos (family and children). Just use the 'Ctrl + K' key to start the export to copy album parts into other albums.
+Sometimes, it is more convenient to break down your photo/video collection into several parts, especially if it consists of several tens of thousands of images. For example, your photo collection may contain photos of your hobby (oldtimers) and private photos (family and children). Just use the 'Ctrl + K' key to start the export to copy album parts into other albums.
 
  
 * Powerful search
