@@ -1,4 +1,4 @@
-Tagging a digital photo with GERBING Fotoalbum is as simple as in the past to write on a mounted slide (see [filename list](https://drive.google.com/open?id=14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy&authuser=maloi.gerbing%40gmail.com&usp=drive_fs)).
+Tagging a digital photo with GERBING Fotoalbum is as simple as in the past to write on a mounted slide (see [filename list](https://drive.google.com/file/d/14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy/view)).
 
 GERBING Fotoalbum 15 is an unicode-enabled image data base software to archive find and display your fotos/videos. So you organize your image archive. You can create any number of foto albums. A single foto album is a union of files, data base and programs. GERBING Fotoalbum 15 uses a microsoft access data base or a Microsoft sql server data base.
 
