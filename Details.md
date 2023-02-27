@@ -83,7 +83,7 @@ This function is interesting for users who use IPTC fields in their JPG photos, 
  
 * Actions with the actual file
 
-It is not necessary to have built in image processing functions. You can jump from the actual file to your favorite Application connected with the filename extension. This and other actions can be selected from the [filename list](https://drive.google.com/open?id=14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy&authuser=maloi.gerbing%40gmail.com&usp=drive_fs). Here you have an overview over all these actions:
+It is not necessary to have built in image processing functions. You can jump from the actual file to your favorite Application connected with the filename extension. This and other actions can be selected from the [filename list](https://drive.google.com/file/d/14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy/view). Here you have an overview over all these actions:
 
 1.Open for the actual file the Application connected with the filename extension
 
