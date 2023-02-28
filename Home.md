@@ -4,3 +4,7 @@ How to
 * [search photos with GEO position](https://drive.google.com/file/d/14nNIhnv4GNKcig12n8ZtcFQMwYKobF1r/view)
 * [use the list window-filename list](https://drive.google.com/file/d/14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy/view)
 * [show GEO position](https://drive.google.com/file/d/15-9xXu84OSfALZk55Fb_ZLReIwesFpl9/view)
+
+Systems:
+
+Win 98/ME/2000/XP/Vista/Win7/Win8/Win10/Win11
