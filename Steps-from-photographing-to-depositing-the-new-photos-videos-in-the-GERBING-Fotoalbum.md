@@ -42,4 +42,4 @@ You will now receive all new entries. You can then select all new entries or the
 
  
 
-8. From now on you can find your new photos/videos with a [database search](https://github.com/maloi-source/Gerbing-Fotoalbum-15/wiki/Fotos/Search_criteria.htm). You should do so, because now every new entry can be described with more different keywords. Now for example the different persons are entered. Or you can describe every new entry with your own comment.
+8. From now on you can find your new photos/videos with a [data base search](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view). You should do so, because now every new entry can be described with more different keywords. Now for example the different persons are entered. Or you can describe every new entry with your own comment.
