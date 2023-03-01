@@ -1,3 +1,7 @@
 ### 1. Why is a data base more efficient as an ingenious folder structure or as thumbnail overviews or as an IPTC fulltext search?
 
-Among the advantages of an image data base software are: creating custom keyword fields, the use of stored queries, diverse combinations when searching for keywords with AND, OR, NOT. GERBING Fotoalbum 17 can import keywords from EXIF or IPTC fields but also write back database keywords into IPTC fields. Thus you do not need third-party software for generating metadata.
+Among the advantages of an image data base software are: creating custom keyword fields, the use of stored queries, diverse combinations when searching for keywords with AND, OR, NOT. GERBING Fotoalbum can import keywords from EXIF or IPTC fields but also write back database keywords into IPTC fields. Thus you do not need third-party software for generating metadata.
+
+### 2. Must I know how a data base works?
+
+No, however it is no fault because you then better understand the power of the program and can better use the functions for finding. GERBING fotoalbum uses a Microsoft Access data base or a sql server data base. There is no need to have installed Microsoft Access on your computer to run GERBING Fotoalbum. Only a few expert tasks in the Professional Version can not be executed without an installed Microsoft Access. To run the sql server version you must have installed a Microsoft sql server.
