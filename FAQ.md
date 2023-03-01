@@ -30,3 +30,12 @@ Yes, of course. There is an automatic for ongoing photos (slideshow, diashow) or
 ### 8. May I afterwards move or copy my files and the data base on another location?
  
 Yes, to move the files including data base on CD or DVD or USB stick or network drives is possible without a loss of synchronisation between the files and the data base and you can also work with the CD or DVD or USB stick directly. If you move all files including the data base to a network drive you can for example create a central photo archive for all members of your company.
+
+### 9. Why has the program no colored surface and hardly menus but is operated mainly by pressing keys?
+ 
+The program has an 8-year maturity time from 1997 to 2005 behind itself before it was introduced to the public. In this maturity time the program was judged again and again by its users (programmer colleagues, friends, members of the family), examined and rubbed smooth, with the result:
+
+-we do not want and need functions, for which there is already different software.
+-we want to see photos on the screen, which fill out the screen and therefore no title bars and no menu bars.
+-we want to come to the result with few mouse clicks or keystrokes.
+
