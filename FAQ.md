@@ -84,5 +84,5 @@ Yes, under the following conditions:
 ### 17. How can I open various Fotoalbums from the desktop?
  
 There are two variants:
-* 1. You click on the desktop icon 'GERBING Fotoalbum' while holding down the Shift key. Then a window opens where you must select the fotos.mdb.
-* 2. You create yourself a shortcut for each fotos.exe you want  to open from the desktop. This is done using the right mouse button. 
+* You click on the desktop icon 'GERBING Fotoalbum' while holding down the Shift key. Then a window opens where you must select the fotos.mdb.
+* You create yourself a shortcut for each fotos.exe you want  to open from the desktop. This is done using the right mouse button. 
