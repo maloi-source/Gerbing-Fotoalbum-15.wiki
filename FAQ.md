@@ -80,3 +80,9 @@ Yes, under the following conditions:
 * 16.2. You can also subsequently let fill the fields GPSLatitude and GPS Longitude, use menu File... -> field update by repeated import. The GEO-position can be assigned not only to JPG photos, but to each record in the database. This is done via the menu File ... -> Enter GEO-Position. GEO positions inserted in this way can, in the case of JPG photos, be transferred to the photos with the tool Fotosmdb -> EXIF/IPTC.... 
 
 * 16.3. When searching, you have to search for the user defined database fields GPSLatitude and GPSLongitude. This is done via the button 'user defined fields ...' -> [search photos with GEO position](https://drive.google.com/file/d/14nNIhnv4GNKcig12n8ZtcFQMwYKobF1r/view) -> then draw a rectangle with the mouse on a Map Neck you selected. The photos then found are from this area. 
+
+### 17. How can I open various Fotoalbums from the desktop?
+ 
+There are two variants:
+* 1. You click on the desktop icon 'GERBING Fotoalbum' while holding down the Shift key. Then a window opens where you must select the fotos.mdb.
+* 2. You create yourself a shortcut for each fotos.exe you want  to open from the desktop. This is done using the right mouse button. 
