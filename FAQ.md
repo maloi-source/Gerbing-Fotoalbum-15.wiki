@@ -35,9 +35,9 @@ Yes, to move the files including data base on CD or DVD or USB stick or network 
  
 The program has an 8-year maturity time from 1997 to 2005 behind itself before it was introduced to the public. In this maturity time the program was judged again and again by its users (programmer colleagues, friends, members of the family), examined and rubbed smooth, with the result:
 
--we do not want and need functions, for which there is already different software.
--we want to see photos on the screen, which fill out the screen and therefore no title bars and no menu bars.
--we want to come to the result with few mouse clicks or keystrokes.
+* we do not want and need functions, for which there is already different software.
+* we want to see photos on the screen, which fill out the screen and therefore no title bars and no menu bars.
+* we want to come to the result with few mouse clicks or keystrokes.
 
 ### 10. Are there zoom functions?
 Yes, you can zoom in or zoom out and you have a square zoom. The square zoom works, as the name already says by cooperation of the user who draws a rectangle in the image with the mouse. This happens by clicking and holding the left mouse button and moving at the same time in direction from left to right and from top to bottom. At this a hatched rectangle is drawn. The content of the rectangle is displayed zoomed.
@@ -61,6 +61,11 @@ No, is not intended also.
 
 ### 13. I suspect that the data base unnecessarily increases itself, can I do something against this? 
 It is a known behaviour of a Microsoft Access data base that it blows up after some time. If you suspect this, start 'Fotos.exe' and end the program immediately by clicking the close cross. You get some reference values for a better assessment here. A data base with 10.000 records is about 2,5 MB large, a data base with 50.000 entries is about 12,0 MB large.
+
+### 14. Can I relocate my fotoalbum to another hard drive or to another computer?
+ 
+* 14.1.Tip for the relocation of a fotoalbum from one location to another on the same computer:  Another location can be a different hard drive, an external hard drive, an USB stick, a drive on the network. You must observe the rules of the trinity than you can move or copy the fotoalbum by the windows explorer to the new location. That is all you have to do. If you run 'fotos.exe' from the new location, it just has to work as at the old location.
+* 14.2.Tip for the relocation of a fotoalbum from one computer to another:  This is basically the same as the relocation of a fotoalbum from one location to another on the same computer. If on the other computer is not yet installed 'GERBING Fotoalbum', you must install the program, i.e. you must run the installation file. Select at any case a destination folder other than the location of the relocated fotoalbum.
 
 
 
