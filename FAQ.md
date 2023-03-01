@@ -16,8 +16,8 @@ Yes, but you can assign the keywords groupwise which are same for a group of fil
 
 ### 5. How to edit keywords?
 
-You can edit the keywords (new, change, delete) of the files easily directly in a [list window](https://github.com/maloi-source/Gerbing-Fotoalbum-15/wiki/FAQ/Fotos/Filename_list.htm). In the list window you see many lines, one line and optionally one thumbnail for every photo/video. You must have write access to edit keywords.
+You can edit the keywords (new, change, delete) of the files easily directly in a [filename list](https://drive.google.com/file/d/14nWHUQSiw20u_zkWTk0iKoWolWPU1yHy/view). In the list window you see many lines, one line and optionally one thumbnail for every photo/video. You must have write access to edit keywords.
 
 ### 6. How do I use the keywords for finding?
 
-At the program start you see a [search mask](https://github.com/maloi-source/Gerbing-Fotoalbum-15/wiki/FAQ/Fotos/Search_criteria.htm) with fields, where you shall enter your keywords. If you enter nothing, you find all files which there are in the data base. If you enter keywords, you only find the files which are described by these keywords. The user has the choice, whether he looks for free keywords or only for keywords which guaranteed are available. When you enter keywords into the search mask you can choose whether the keywords shall be connected by 'OR' or by 'AND'. Default is 'AND'. Additionaly you can search by 'AND' for the file date or part of the filename.
+At the program start you see a [search mask](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view) with fields, where you shall enter your keywords. If you enter nothing, you find all files which there are in the data base. If you enter keywords, you only find the files which are described by these keywords. The user has the choice, whether he looks for free keywords or only for keywords which guaranteed are available. When you enter keywords into the search mask you can choose whether the keywords shall be connected by 'OR' or by 'AND'. Default is 'AND'. Additionaly you can search by 'AND' for the file date or part of the filename.
