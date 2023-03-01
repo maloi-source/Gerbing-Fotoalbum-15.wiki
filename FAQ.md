@@ -1,0 +1,1 @@
+### 1. Why is a data base more efficient as an ingenious folder structure or as thumbnail overviews or as an IPTC fulltext search?
