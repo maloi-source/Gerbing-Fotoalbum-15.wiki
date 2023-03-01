@@ -30,15 +30,15 @@
 
 6. If you find it unimportant to search your photos/videos through a database, you're done. You can retrieve your photos/videos with the help of a year and a clever file name.
 
-However, GERBING FotoAlbum is a database software that can search for keywords. In the next step, you determine which keywords should contain your new entries.
+   However, GERBING FotoAlbum is a database software that can search for keywords. In the next step, you determine which keywords should contain your new entries.
 
-At this point, you cannot find your new entries via a database search, because the database does not know anything about the new entries.
+   At this point, you cannot find your new entries via a database search, because the database does not know anything about the new entries.
 
  
 
 7. You use the tool Fotosmdb.exe to add the new entries from step 1 to 5 into the database. Click on the button Check3.
 
-You will now receive all new entries. You can then select all new entries or the part of the new entries that can be described with the same keywords. These keywords are assigned to each new entry.
+   You will now receive all new entries. You can then select all new entries or the part of the new entries that can be described with the same keywords. These keywords are assigned to each new entry.
 
  
 
