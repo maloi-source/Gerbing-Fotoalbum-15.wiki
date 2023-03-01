@@ -42,4 +42,22 @@ The program has an 8-year maturity time from 1997 to 2005 behind itself before i
 ### 10. Are there zoom functions?
 Yes, you can zoom in or zoom out and you have a square zoom. The square zoom works, as the name already says by cooperation of the user who draws a rectangle in the image with the mouse. This happens by clicking and holding the left mouse button and moving at the same time in direction from left to right and from top to bottom. At this a hatched rectangle is drawn. The content of the rectangle is displayed zoomed.
 
+### 11. Is there a version for Mac OS?
+ 
+No, is not intended also.
+
+### 12. What is the content of the package GERBING fotoalbum?
+ 
+* BatchHistogramCorrection.exe program for histogram correction for pale images in batch mode
+* BatchHistogramCorrection.chm associated help file
+* Diashow.exe program to display fotos without the use of a data base
+* Diashow.chm associated help file
+* fotos.exe Program for looking for fotos/videos in the data base and to display them
+* Fotos.chm associated help file
+* Fotosmdb.exe Tool to 'Create new data base records' in the data base (with Drag&Drop) and to examine for valid contents
+* Fotosmdb.chm associated help file
+* RenamMdb.exe Tool Tool to the simultaneous and corresponding change of filename of Fotos/Videos both in the data base and in the folder
+* RenamMdb.chm associated help file
+
+
 
