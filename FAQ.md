@@ -13,3 +13,7 @@ Yes, but you can assign the keywords groupwise which are same for a group of fil
 ### 4. What does 'free keywords' mean?
 
 'Free keywords' means, you need not to define the keywords in a previous step. For example you can allocate a whole series of 'free keywords' to the field 'situation', as '10th anniversary class reunion goethe school'. You can define user defined keyword fields.
+
+### 5. How to edit keywords?
+
+You can edit the keywords (new, change, delete) of the files easily directly in a [list window](https://github.com/maloi-source/Gerbing-Fotoalbum-15/wiki/FAQ/Fotos/Filename_list.htm). In the list window you see many lines, one line and optionally one thumbnail for every photo/video. You must have write access to edit keywords.
