@@ -39,3 +39,7 @@ The program has an 8-year maturity time from 1997 to 2005 behind itself before i
 -we want to see photos on the screen, which fill out the screen and therefore no title bars and no menu bars.
 -we want to come to the result with few mouse clicks or keystrokes.
 
+### 10. Are there zoom functions?
+Yes, you can zoom in or zoom out and you have a square zoom. The square zoom works, as the name already says by cooperation of the user who draws a rectangle in the image with the mouse. This happens by clicking and holding the left mouse button and moving at the same time in direction from left to right and from top to bottom. At this a hatched rectangle is drawn. The content of the rectangle is displayed zoomed.
+
+
