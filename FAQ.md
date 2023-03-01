@@ -9,3 +9,7 @@ No, however it is no fault because you then better understand the power of the p
 ### 3. Must I really provide every photo/video with keywords?
 
 Yes, but you can assign the keywords groupwise which are same for a group of files with the tool Fotosmdb -> Check3 or just with Drag&Drop from the Windows Explorer. The standard data base fields are 'year situation location country people comment'. You do not need to deliver keywords for each data base field. In the extreme case you can let empty all data base fields, but it will be difficult then to find a certain photo/video.
+
+### 4. What does 'free keywords' mean?
+
+'Free keywords' means, you need not to define the keywords in a previous step. For example you can allocate a whole series of 'free keywords' to the field 'situation', as '10th anniversary class reunion goethe school'. You can define user defined keyword fields.
