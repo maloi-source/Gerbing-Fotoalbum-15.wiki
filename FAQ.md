@@ -10,6 +10,7 @@ No, however it is no fault because you then better understand the power of the p
 
 Yes, but you can assign the keywords groupwise which are same for a group of files with the tool Fotosmdb -> Check3 or just with Drag&Drop from the Windows Explorer. The standard data base fields are 'year situation location country people comment'. You do not need to deliver keywords for each data base field. In the extreme case you can let empty all data base fields, but it will be difficult then to find a certain photo/video.
 
+
 ### 4. What does 'free keywords' mean?
 
 'Free keywords' means, you need not to define the keywords in a previous step. For example you can allocate a whole series of 'free keywords' to the field 'situation', as '10th anniversary class reunion goethe school'. You can define user defined keyword fields.
@@ -21,3 +22,11 @@ You can edit the keywords (new, change, delete) of the files easily directly in 
 ### 6. How do I use the keywords for finding?
 
 At the program start you see a [search mask](https://drive.google.com/file/d/14hMzebCKMf-AGXHmmew-6uMjUwtLL2z3/view) with fields, where you shall enter your keywords. If you enter nothing, you find all files which there are in the data base. If you enter keywords, you only find the files which are described by these keywords. The user has the choice, whether he looks for free keywords or only for keywords which guaranteed are available. When you enter keywords into the search mask you can choose whether the keywords shall be connected by 'OR' or by 'AND'. Default is 'AND'. Additionaly you can search by 'AND' for the file date or part of the filename.
+
+### 7. Can I show the found fotos/videos automatically as diashow?
+
+Yes, of course. There is an automatic for ongoing photos (slideshow, diashow) or for videos (interactively arranged film).
+
+### 8. May I afterwards move or copy my files and the data base on another location?
+ 
+Yes, to move the files including data base on CD or DVD or USB stick or network drives is possible without a loss of synchronisation between the files and the data base and you can also work with the CD or DVD or USB stick directly. If you move all files including the data base to a network drive you can for example create a central photo archive for all members of your company.
