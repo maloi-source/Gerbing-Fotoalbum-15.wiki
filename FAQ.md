@@ -67,6 +67,10 @@ It is a known behaviour of a Microsoft Access data base that it blows up after s
 * 14.1.Tip for the relocation of a fotoalbum from one location to another on the same computer:  Another location can be a different hard drive, an external hard drive, an USB stick, a drive on the network. You must observe the rules of the trinity than you can move or copy the fotoalbum by the windows explorer to the new location. That is all you have to do. If you run 'fotos.exe' from the new location, it just has to work as at the old location.
 * 14.2.Tip for the relocation of a fotoalbum from one computer to another:  This is basically the same as the relocation of a fotoalbum from one location to another on the same computer. If on the other computer is not yet installed 'GERBING Fotoalbum', you must install the program, i.e. you must run the installation file. Select at any case a destination folder other than the location of the relocated fotoalbum.
 
+### 15. I am using other software for archiving my photos but I want to change to a database software and want to use GERBING Fotoalbum. I have about 20,000 fotos  scattered on the computer.
+ 
+See steps. The most important step is that you combine all photo/video files below one folder (fotoalbum folder). Under the fotoalbum folder you should create year folders (four-digit years) under the year folders you can but do not need to create other folders. In the fotoalbum folder must run GERBING Fotoalbum or must be installed there. You then create the database quite easily, if your photos contain IPTC fields. If this is not the case, you should create the database step by step by the function Check3 of the tool Fotosmdb. Step by step take a group of photos that can be described with the same keywords. You do this until the function Check3 does not report errors. If you then want to attach individual key words to your photos, you have to either scroll through the fotoalbum or search at first for known keywords.
+
 
 
 
