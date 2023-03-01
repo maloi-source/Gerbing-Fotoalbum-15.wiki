@@ -71,6 +71,12 @@ It is a known behaviour of a Microsoft Access data base that it blows up after s
  
 See steps(https://github.com/maloi-source/Gerbing-Fotoalbum-15/wiki/Steps-from-photographing-to-depositing-the-new-photos-videos-in-the-GERBING-Fotoalbum). The most important step is that you combine all photo/video files below one folder (fotoalbum folder). Under the fotoalbum folder you should create year folders (four-digit years) under the year folders you can but do not need to create other folders. In the fotoalbum folder must run GERBING Fotoalbum or must be installed there. You then create the database quite easily, if your photos contain IPTC fields. If this is not the case, you should create the database step by step by the function Check3 of the tool Fotosmdb. Step by step take a group of photos that can be described with the same keywords. You do this until the function Check3 does not report errors. If you then want to attach individual key words to your photos, you have to either scroll through the fotoalbum or search at first for known keywords.
 
+### 16. I have many photos with geotags (GPS positions). Can I search for them with GERBING Fotoalbum?
+ 
+Yes, under the following conditions:
 
+* 16.1. When you add new geo-tagged photos into the database you need to define from which EXIF field the fields GPSLatitude or GPSLongitude should be filled, eg EXIF-​​GPSLatitude and EXIF-GPSLongitude.
 
+* 16.2. You can also subsequently let fill the fields GPSLatitude and GPS Longitude, use menu File... -> field update by repeated import. The GEO-position can be assigned not only to JPG photos, but to each record in the database. This is done via the menu File ... -> Enter GEO-Position. GEO positions inserted in this way can, in the case of JPG photos, be transferred to the photos with the tool Fotosmdb -> EXIF/IPTC.... 
 
+* 16.3. When searching, you have to search for the user defined database fields GPSLatitude and GPSLongitude. This is done via the button 'user defined fields ...' -> [search photos with GEO position](https://drive.google.com/file/d/14nNIhnv4GNKcig12n8ZtcFQMwYKobF1r/view) -> then draw a rectangle with the mouse on a Map Neck you selected. The photos then found are from this area. 
