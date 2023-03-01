@@ -59,5 +59,9 @@ No, is not intended also.
 * RenamMdb.exe Tool Tool to the simultaneous and corresponding change of filename of Fotos/Videos both in the data base and in the folder
 * RenamMdb.chm associated help file
 
+### 13. I suspect that the data base unnecessarily increases itself, can I do something against this? 
+It is a known behaviour of a Microsoft Access data base that it blows up after some time. If you suspect this, start 'Fotos.exe' and end the program immediately by clicking the close cross. You get some reference values for a better assessment here. A data base with 10.000 records is about 2,5 MB large, a data base with 50.000 entries is about 12,0 MB large.
+
+
 
 
