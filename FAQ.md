@@ -4,4 +4,8 @@ Among the advantages of an image data base software are: creating custom keyword
 
 ### 2. Must I know how a data base works?
 
-No, however it is no fault because you then better understand the power of the program and can better use the functions for finding. GERBING fotoalbum uses a Microsoft Access data base or a sql server data base. There is no need to have installed Microsoft Access on your computer to run GERBING Fotoalbum. Only a few expert tasks in the Professional Version can not be executed without an installed Microsoft Access. To run the sql server version you must have installed a Microsoft sql server.
+No, however it is no fault because you then better understand the power of the program and can better use the functions for finding. GERBING fotoalbum uses a Microsoft Access data base or a sql server data base. There is no need to have installed Microsoft Access on your computer to run GERBING Fotoalbum. Only a few expert tasks can not be executed without an installed Microsoft Access. To run the sql server version you must have installed a Microsoft sql server.
+
+### 3. Must I really provide every photo/video with keywords?
+
+Yes, but you can assign the keywords groupwise which are same for a group of files with the tool Fotosmdb -> Check3 or just with Drag&Drop from the Windows Explorer. The standard data base fields are 'year situation location country people comment'. You do not need to deliver keywords for each data base field. In the extreme case you can let empty all data base fields, but it will be difficult then to find a certain photo/video.
